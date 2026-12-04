@@ -20,20 +20,23 @@ I am a first-year PhD candidate at HKUST NLP Group and pursuing a Ph.D. in Compu
   - Professor Junxian He previously advised me during undergraduate studies at SJTU.
 - **Zhiyuan Honor Scholarship**, Shanghai Jiao Tong University.
 
-HKUST NLP Group is led by Professor Junxian He and focuses on natural language processing research.
+Professor Junxian He is a Professor at HKUST NLP Group and leads the group, which focuses on natural language processing research.
 
 ## Research Experience
 
 - **Research Intern at MINIMAX** — February 2025 - Present.
 - **Research Intern at Tencent WXG** — June 2024 - September 2024.
-  - Advisor: Zifei Shan.
+  - Advisor: Zifei Shan (Tencent WXG).
 - **Research Intern at Shanghai AI Lab** — June 2023 - December 2023.
-  - Advisor: Prof. Yu Cheng.
+  - Advisor: Prof. Yu Cheng (Shanghai AI Lab).
 
 ## Skills
 
 - Natural Language Processing
 - Machine Learning
+
+## Research Interests
+
 - LLM Reasoning and Reinforcement Learning
 - Hallucination in Vision-Language Models (VLM)
 - LLM Truthfulness and Interpretability
@@ -44,7 +47,7 @@ HKUST NLP Group is led by Professor Junxian He and focuses on natural language p
    - **First author:** Junteng Liu.
    - **Published on:** Arxiv.
    - **Co-authors:** Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He.
-   - **GitHub code repository:** Has GitHub code repository.
+   - **GitHub code repository:** Available.
 
 2. **On the Perception Bottleneck of VLMs for Chart Understanding** (2025)
    - **First author:** Junteng Liu.
